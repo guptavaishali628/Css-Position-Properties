@@ -1,0 +1,39 @@
+div{
+height:100px;
+width: 100px;
+border: 2px solid black;
+display: inline-block;
+}
+
+/*------Position(static,relative,absolute,fixed,sticky)-----------*/
+#box1{
+    position: static;
+    top: 50px; /*box do not change their position(do not work with other properties) in "static position"*/
+    bottom: 50px;
+    background-color: aqua;
+    z-index: 1;  /*z-index do not support on static position*/
+}
+
+#box2{
+    position: relative;
+    top: 20px; /*box can change their position( work with other properties) in "relative property"*/
+    left: 10px;
+    background-color: brown;
+}
+
+#box3{
+    position: absolute;
+    top: 20px; /*box can change their position(work with other properties) in absolute property*/
+    left: 20px; /* shift it self by their parent tag*/
+    background-color: blueviolet;
+    z-index: -1;  /*overlapping hide*/
+}
+
+#box4{
+    position: fixed;
+    right: 10px; /*box can change their position(work with other properties) in fixed property*/
+    /* shift it self by document*/
+   /* bottom: 0px; to set it on the bottom */
+    background-color: pink;
+}
+
